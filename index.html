@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Desenvolvedor</title>
+    
+    <style>
+        /* Estilização geral */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* Estilo para todas as seções */
+        section {
+            height: 100vh; /* altura da seção = altura da tela */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* cria o efeito parallax */
+        }
+
+        /* Título principal */
+        h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        h2, h3, p, ul {
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Fundo de cada seção */
+        .bg1 {
+            background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1470&q=80');
+        }
+
+        .bg2 {
+            background-image: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=1470&q=80');
+        }
+
+        .bg3 {
+            background-image: url('https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=1470&q=80');
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: black;
+            padding: 20px;
+            text-align: center;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seção 1 - Título -->
+    <section class="bg1">
+        <h1>Perfil do Desenvolvedor</h1>
+    </section>
+
+    <!-- Seção 2 - Sobre Mim -->
+    <section class="bg2">
+        <h2>Sobre Mim</h2>
+        <p>Tenho 18 anos, estudo programação e pretendo melhorar minhas habilidades como DEV.</p>
+        <p>Também estou aprendendo outros idiomas, com foco no inglês.</p>
+    </section>
+
+    <!-- Seção 3 - Habilidades -->
+    <section class="bg3">
+        <h2>Minhas Habilidades</h2>
+        <ul>
+            <li>Programação</li>
+            <li>Design de Software</li>
+            <li>Implementação de Soluções</li>
+            <li>Comunicação Escrita e Oral</li>
+            <li>Trabalho em Equipe</li>
+        </ul>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        Desenvolvido por Leonardo Peniche
+    </footer>
+
+</body>
+</html>
